@@ -1,3 +1,4 @@
+<?php session_start(); ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -23,8 +24,14 @@
         <a href="home.php" class="active">Home</a>
         <a href="#about">About Us</a>
         <a href="#services">Our Services</a>
-        <a href="login.php">Login</a>
-        <a href="managerregister.php">Register</a>
+        <a href="#categories">Categories</a>
+        <?php if (isset($_SESSION["manager_id"])) { ?>
+            <a href="managerdashboard.php">Dashboard</a>
+            <a href="../control/logout_control.php">Logout</a>
+        <?php } else { ?>
+            <a href="login.php">Login</a>
+            <a href="managerregister.php">Register</a>
+        <?php } ?>
     </nav>
 
     <!-- Main Content -->
@@ -50,6 +57,30 @@
             </p>
 
             <a href="login.php" class="btn">Get Started</a>
+        </section>
+
+        <!-- User Categories -->
+        <section id="categories" class="content-card">
+            <h2>Choose Your Category</h2>
+
+            <div class="category-grid">
+                <a href="login.php?category=Admin" class="category-card">
+                    <h3>Admin</h3>
+                    <p>Manage the whole platform.</p>
+                </a>
+                <a href="login.php?category=Customer" class="category-card">
+                    <h3>Customer</h3>
+                    <p>Rent and ride e-bikes.</p>
+                </a>
+                <a href="login.php?category=Manager" class="category-card">
+                    <h3>Station Manager</h3>
+                    <p>Manage stations and vehicles.</p>
+                </a>
+                <a href="login.php?category=Maintenance Staff" class="category-card">
+                    <h3>Maintenance Staff</h3>
+                    <p>Keep vehicles in working order.</p>
+                </a>
+            </div>
         </section>
 
         <!-- About Us -->

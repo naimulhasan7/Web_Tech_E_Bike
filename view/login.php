@@ -33,7 +33,8 @@
                 <label for="username">Username / Email:</label>
                 <input type="text" id="username"
                        name="username"
-                       placeholder="Enter your username or email">
+                       placeholder="Enter your username or email"
+                       value="<?php echo htmlspecialchars($usernameValue); ?>">
                 <span class="error" id="usernameError"><?php echo $usernameError; ?></span>
 
                 <label for="password">Password:</label>
@@ -45,12 +46,17 @@
                 <label for="category">Category:</label>
                 <select id="category" name="category">
                     <option value="">Select Category</option>
-                    <option value="Admin">Admin</option>
-                    <option value="Customer">Customer</option>
-                    <option value="Manager">Manager</option>
-                    <option value="Maintenance Staff">Maintenance Staff</option>
+                    <option value="Admin" <?php if ($selectedCategory == "Admin") echo "selected"; ?>>Admin</option>
+                    <option value="Customer" <?php if ($selectedCategory == "Customer") echo "selected"; ?>>Customer</option>
+                    <option value="Manager" <?php if ($selectedCategory == "Manager") echo "selected"; ?>>Manager</option>
+                    <option value="Maintenance Staff" <?php if ($selectedCategory == "Maintenance Staff") echo "selected"; ?>>Maintenance Staff</option>
                 </select>
                 <span class="error" id="categoryError"><?php echo $categoryError; ?></span>
+
+                <label class="remember">
+                    <input type="checkbox" name="remember" <?php if ($rememberChecked) echo "checked"; ?>>
+                    Remember me
+                </label>
 
                 <button type="submit" name="submit">Login</button>
 
@@ -70,6 +76,8 @@
     </footer>
 
     <a href="home.php" class="home-fixed-btn">Back to Home</a>
+
+    <script src="../js/login.js"></script>
 
 </body>
 </html>

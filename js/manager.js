@@ -89,18 +89,15 @@ function validateConfirmPassword() {
 }
 
 form.addEventListener("submit", function (event) {
-    event.preventDefault();
-
     var nameOk = validateName();
     var blockOk = validateBlock();
     var areaOk = validateArea();
     var capacityOk = validateCapacity();
     var confirmOk = validateConfirmPassword();
 
-    if (nameOk && blockOk && areaOk && capacityOk && confirmOk) {
-        successBox.innerHTML = "Registration Successful!";
-    } else {
-        successBox.innerHTML = "";
+    // JS e vul thakle form jabe na, thik thakle PHP (server) validation e jabe
+    if (!(nameOk && blockOk && areaOk && capacityOk && confirmOk)) {
+        event.preventDefault();
     }
 });
 

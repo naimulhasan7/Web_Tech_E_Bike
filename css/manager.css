@@ -280,3 +280,116 @@ textarea:focus {
         display: none;
     }
 }
+
+/* ===== Station Manager panel (Final Lab) ===== */
+.form-container.wide {
+    max-width: 980px;
+}
+
+a.btn {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn-small {
+    padding: 0.4rem 1.1rem;
+    font-size: 0.85rem;
+}
+
+.btn-danger {
+    background-color: #c62828;
+    color: #ffffff;
+}
+
+.btn-danger:hover {
+    background-color: #8e0000;
+    transform: translateY(-3px);
+}
+
+.flash {
+    margin-bottom: 1rem;
+    padding: 0.7rem 1rem;
+    text-align: center;
+    font-weight: bold;
+    color: #1b5e20;
+    background-color: #e8f5e9;
+    border: 2px solid #66bb6a;
+    border-radius: 10px;
+}
+
+.static-value {
+    font-weight: 600;
+}
+
+.search-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+}
+
+.search-form input {
+    flex: 1;
+    min-width: 200px;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.data-table th,
+.data-table td {
+    padding: 0.6rem 0.8rem;
+    text-align: left;
+    border-bottom: 1px solid #c8e6c9;
+}
+
+.data-table th {
+    color: #ffffff;
+    background-color: #2e7d32;
+}
+
+.data-table tr:nth-child(even) {
+    background-color: #f1f8e9;
+}
+
+.action-cell {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.action-cell form {
+    margin: 0;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.dash-card {
+    display: block;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    color: #1b5e20;
+    background-color: #f1f8e9;
+    border: 2px solid #c8e6c9;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dash-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}

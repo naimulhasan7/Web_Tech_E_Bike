@@ -248,3 +248,15 @@ footer p {
         padding: 1.5rem 1.2rem;
     }
 }
+
+/* ===== Remember me (Final Lab) ===== */
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 400;
+}
+
+.remember input {
+    width: auto;
+}

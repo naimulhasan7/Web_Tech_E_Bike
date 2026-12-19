@@ -27,6 +27,7 @@
             <p class="subtitle">Create your Station Manager account.</p>
 
             <div id="successMessage" class="success-message"></div>
+            <span class="error"><?php echo $dbError; ?></span>
 
             <form id="registerForm" action="" method="post" novalidate>
                 <table class="form-table" cellpadding="5">
@@ -42,7 +43,10 @@
                     <tr>
                         <td class="label-col"><label for="email">Email</label></td>
                         <td class="colon">:</td>
-                        <td><input type="email" id="email" name="email"></td>
+                        <td>
+                            <input type="email" id="email" name="email">
+                            <span class="error" id="emailError"><?php echo $emailError; ?></span>
+                        </td>
                     </tr>
                     <tr>
                         <td class="label-col"><label for="phone">Phone Number</label></td>
@@ -57,12 +61,18 @@
                     <tr>
                         <td class="label-col"><label for="username">Username</label></td>
                         <td class="colon">:</td>
-                        <td><input type="text" id="username" name="username"></td>
+                        <td>
+                            <input type="text" id="username" name="username">
+                            <span class="error" id="usernameError"><?php echo $usernameError; ?></span>
+                        </td>
                     </tr>
                     <tr>
                         <td class="label-col"><label for="password">Password</label></td>
                         <td class="colon">:</td>
-                        <td><input type="password" id="password" name="password"></td>
+                        <td>
+                            <input type="password" id="password" name="password">
+                            <span class="error" id="passwordError"><?php echo $passwordError; ?></span>
+                        </td>
                     </tr>
                     <tr>
                         <td class="label-col"><label for="confirm_password">Confirm Password</label></td>
@@ -147,5 +157,7 @@
     </main>
 
     <a href="home.php" class="home-fixed-btn">Back to Home</a>
+    <script src="../js/manager.js"></script>
+    <script src="../js/availability.js"></script>
 </body>
 </html>
