@@ -1,65 +1,120 @@
-var loginForm = document.getElementById("loginForm");
 
-function showError(errorId, message) {
-    document.getElementById(errorId).innerHTML = message;
+
+const form = document.getElementById("loginForm");
+
+const username = document.getElementById("username");
+
+const password = document.getElementById("password");
+
+const category = document.getElementById("category");
+
+const message = document.getElementById("message");
+
+
+
+
+function validateLogin() {
+
+    
+
+    let usernameValue = username.value.trim();
+
+    let passwordValue = password.value;
+
+    let categoryValue = category.value;
+
+
+    
+
+    let errors = [];
+
+
+    
+
+    if (usernameValue === "") {
+
+        errors.push("Username / Email cannot be empty.");
+
+    }
+
+    
+else {
+
+    if (category.value !== "Manager" && (!usernameValue.includes("@") || !usernameValue.includes("."))) {
+
+        errors.push("Enter a valid email address.");
+
+    }
+
 }
 
-function clearError(errorId) {
-    document.getElementById(errorId).innerHTML = "";
+    
+
+    if (passwordValue === "") {
+
+        errors.push("Password cannot be empty.");
+
+    }
+
+    
+
+    else if (passwordValue.length < 6) {
+
+        errors.push("Password must contain at least 6 characters.");
+
+    }
+
+
+    
+
+    if (categoryValue === "") {
+
+        errors.push("Please select your category.");
+
+    }
+
+
+    
+    if (errors.length > 0) {
+
+    message.innerHTML = "Login Failed! Please check your information.";
+    message.style.color = "red";
+
+    return false;
+
 }
+else {
 
-function validateUsername() {
-    var username = document.getElementById("username").value.trim();
-    var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    message.innerHTML = "Login Successful! All information is valid.";
+    message.style.color = "green";
 
-    if (username === "") {
-        showError("usernameError", "Username or email cannot be empty.");
-        return false;
-    }
-    if (username.indexOf("@") !== -1 && !emailPattern.test(username)) {
-        showError("usernameError", "Enter a valid email address.");
-        return false;
-    }
-    clearError("usernameError");
     return true;
+
 }
 
-function validatePassword() {
-    var password = document.getElementById("password").value;
 
-    if (password === "") {
-        showError("passwordError", "Password cannot be empty.");
-        return false;
     }
-    if (password.length < 6) {
-        showError("passwordError", "Password must contain at least 6 characters.");
-        return false;
-    }
-    clearError("passwordError");
-    return true;
-}
 
-function validateCategory() {
-    var category = document.getElementById("category").value;
 
-    if (category === "") {
-        showError("categoryError", "Please select a user category.");
-        return false;
-    }
-    clearError("categoryError");
-    return true;
-}
 
-loginForm.addEventListener("submit", function (event) {
-    var usernameOk = validateUsername();
-    var passwordOk = validatePassword();
-    var categoryOk = validateCategory();
 
-    if (!(usernameOk && passwordOk && categoryOk)) {
+
+
+form.addEventListener("submit", function(event) {
+
+    
+
+    if (!validateLogin()) {
         event.preventDefault();
     }
+
 });
 
-document.getElementById("username").addEventListener("change", validateUsername);
-document.getElementById("password").addEventListener("change", validatePassword);
-document.getElementById("category").addEventListener("change", validateCategory);
+
+// 11. Change Event
+
+form.addEventListener("change", function() {
+
+    message.innerHTML = "";
+
+});

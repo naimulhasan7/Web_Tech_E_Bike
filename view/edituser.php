@@ -1,5 +1,5 @@
 <?php
-include "../control/editusercontrol.php";
+include "../controller/editusercontrol.php";
 if (!$user) { die("Customer not found."); }
 $vehicleNow = $_POST["vehicle"] ?? $user["vehicle"];
 $purposeNow = $_POST["purpose"] ?? $user["travel_purpose"];
@@ -8,7 +8,7 @@ $purposeNow = $_POST["purpose"] ?? $user["travel_purpose"];
 <html>
 <head>
     <title>Edit Profile</title>
-    <link rel="stylesheet" href="edituser.css">
+    <link rel="stylesheet" href="../css/edituser.css">
 </head>
 <body>
 <div class="box">

@@ -1,4 +1,4 @@
-<?php include "../control/managerdashboard_control.php" ?>
+<?php include "../controller/managerdashboard_control.php" ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>

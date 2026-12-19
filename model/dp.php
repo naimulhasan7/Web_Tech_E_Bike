@@ -2,7 +2,7 @@
 // MODEL: all database operations for the Customer (user) category.
 class mydb
 {
-    private $allowedTables = ["users"];
+    private $allowedTables = ["customer"];
 
     private function t($table)
     {
@@ -16,7 +16,7 @@ class mydb
     function openConn()
     {
         mysqli_report(MYSQLI_REPORT_OFF);
-        $conn = new mysqli("localhost", "root", "", "E-ride-service");
+        $conn = new mysqli("localhost", "root", "", "e_ride");
         if ($conn->connect_error) {
             die("Connection Failed");
         }

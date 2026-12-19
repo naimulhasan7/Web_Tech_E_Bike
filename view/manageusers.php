@@ -1,5 +1,5 @@
 <?php
-include "../control/manageusercontrol.php";
+include "../controller/manageusercontrol.php";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -10,7 +10,7 @@ include "../control/manageusercontrol.php";
 
     <title>Manage Customers</title>
 
-    <link rel="stylesheet" href="manageusers.css">
+    <link rel="stylesheet" href="../css/manageusers.css">
 </head>
 
 <body>
@@ -24,7 +24,7 @@ include "../control/manageusercontrol.php";
     <a href="dashboard.php">Dashboard</a>
     <a href="searchuser.php">Search</a>
     <a href="edituser.php">Edit Profile</a>
-    <a href="../control/logout.php">Logout</a>
+    <a href="../controller/logout.php">Logout</a>
 </nav>
 
 <main>

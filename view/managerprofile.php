@@ -1,4 +1,4 @@
-<?php include "../control/managerprofile_control.php" ?>
+<?php include "../controller/managerprofile_control.php" ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>

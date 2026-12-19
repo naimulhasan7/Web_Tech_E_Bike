@@ -1,4 +1,4 @@
-<?php include "../control/managerregister_control.php" ?>
+<?php include "../controller/managerregister_control.php" ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>

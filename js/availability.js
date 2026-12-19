@@ -12,7 +12,7 @@ function checkAvailability(field, inputId, errorId) {
     }
 
     var xhr = new XMLHttpRequest();
-    xhr.open("GET", "../control/checkavailability_control.php?field=" + field + "&value=" + encodeURIComponent(value), true);
+    xhr.open("GET", "../controller/checkavailability_control.php?field=" + field + "&value=" + encodeURIComponent(value), true);
 
     xhr.onreadystatechange = function () {
         if (xhr.readyState !== 4 || xhr.status !== 200) {

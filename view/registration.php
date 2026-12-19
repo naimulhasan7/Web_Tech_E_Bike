@@ -1,6 +1,6 @@
 
 <?php
-include "../control/control.php";
+include "../controller/control.php";
 ?>
 
 <!DOCTYPE html>
@@ -12,7 +12,7 @@ include "../control/control.php";
 
     <title>E-Ride Customer Registration</title>
 
-    <link rel="stylesheet" href="registration.css">
+    <link rel="stylesheet" href="../css/registration.css">
 </head>
 
 <body>
@@ -225,6 +225,6 @@ include "../control/control.php";
         <p>&copy; 2026 E-Ride Services. All rights reserved.</p>
     </footer>
 
-<script src="registration.js"></script>
+<script src="../js/registration.js"></script>
 </body>
 </html>

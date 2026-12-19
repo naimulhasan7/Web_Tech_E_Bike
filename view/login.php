@@ -1,6 +1,11 @@
 
 <?php
-include "../control/logincontrol.php";
+if (($_POST["category"] ?? "") === "Manager") {
+    include "../controller/login_control.php";
+    $success = "";
+} else {
+    include "../controller/logincontrol.php";
+}
 if ($category === "" && isset($_GET["category"])) { $category = $_GET["category"]; }
 ?>
 
@@ -14,7 +19,7 @@ if ($category === "" && isset($_GET["category"])) { $category = $_GET["category"
 
     <title>E-Ride Login</title>
 
-    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="../css/login.css">
 
 </head>
 
@@ -128,7 +133,7 @@ if ($category === "" && isset($_GET["category"])) { $category = $_GET["category"
                 <label><input type="checkbox" name="remember" value="1"> Remember me</label>
 
                 <!-- Login Button -->
-                <button type="submit">
+                <button type="submit" name="submit">
                     Login
                 </button>
 
@@ -167,6 +172,6 @@ if ($category === "" && isset($_GET["category"])) { $category = $_GET["category"
     </footer>
 
 
-<script src="login.js"></script>
+<script src="../js/login.js"></script>
 </body>
 </html>

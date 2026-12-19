@@ -1,5 +1,5 @@
 <?php
-include "../control/auth.php";
+include "../controller/auth.php";
 requireLogin();
 ?>
 <!DOCTYPE html>
@@ -8,7 +8,7 @@ requireLogin();
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Search Customers</title>
-    <link rel="stylesheet" href="manageusers.css">
+    <link rel="stylesheet" href="../css/manageusers.css">
 </head>
 <body>
 <header><h1>E-Ride Services - Customer Area</h1></header>
@@ -19,7 +19,7 @@ requireLogin();
     <a href="searchuser.php">Search</a>
     <a href="manageusers.php">Manage Customers</a>
     <a href="edituser.php">Edit Profile</a>
-    <a href="../control/logout.php">Logout</a>
+    <a href="../controller/logout.php">Logout</a>
 </nav>
 <main>
     <h2>Live Customer Search (AJAX + JSON)</h2>
@@ -44,6 +44,6 @@ requireLogin();
         <tbody></tbody>
     </table>
 </main>
-<script src="searchuser.js"></script>
+<script src="../js/searchuser.js"></script>
 </body>
 </html>

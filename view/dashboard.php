@@ -1,15 +1,5 @@
 <?php
-include "../control/auth.php";
-include "../model/dp.php";
-requireLogin();
-$db = new mydb();
-$conn = $db->openConn();
-$total = $db->countUsers($conn, "users");
-$byVehicle = $db->countByVehicle($conn, "users");
-$counts = ["Bike" => 0, "Scooter" => 0];
-while ($r = $byVehicle->fetch_assoc()) { $counts[$r["vehicle"]] = $r["total"]; }
-$db->closeConn($conn);
-$lastEmail = $_COOKIE["eride_last_email"] ?? "";
+include "../controller/dashboardcontrol.php";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -17,7 +7,7 @@ $lastEmail = $_COOKIE["eride_last_email"] ?? "";
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Customer Dashboard</title>
-    <link rel="stylesheet" href="manageusers.css">
+    <link rel="stylesheet" href="../css/manageusers.css">
 </head>
 <body>
 <header><h1>E-Ride Services - Customer Area</h1></header>
@@ -28,7 +18,7 @@ $lastEmail = $_COOKIE["eride_last_email"] ?? "";
     <a href="searchuser.php">Search</a>
     <a href="manageusers.php">Manage Customers</a>
     <a href="edituser.php">Edit Profile</a>
-    <a href="../control/logout.php">Logout</a>
+    <a href="../controller/logout.php">Logout</a>
 </nav>
 <main>
     <h2>Welcome, <?php echo htmlspecialchars($_SESSION["user_name"]); ?>!</h2>

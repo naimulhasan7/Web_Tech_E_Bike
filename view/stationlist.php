@@ -1,4 +1,4 @@
-<?php include "../control/stationlist_control.php" ?>
+<?php include "../controller/stationlist_control.php" ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -64,7 +64,7 @@
                             <td>
                                 <div class="action-cell">
                                     <a href="stationedit.php?id=<?php echo (int)$row["id"]; ?>" class="btn btn-primary btn-small">Edit</a>
-                                    <form action="../control/stationdelete_control.php" method="post"
+                                    <form action="../controller/stationdelete_control.php" method="post"
                                           onsubmit="return confirm('Delete this station?');">
                                         <input type="hidden" name="id" value="<?php echo (int)$row["id"]; ?>">
                                         <button type="submit" name="delete" class="btn btn-danger btn-small">Delete</button>

@@ -1,4 +1,4 @@
-<?php include "../control/stationadd_control.php" ?>
+<?php include "../controller/stationadd_control.php" ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>

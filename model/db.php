@@ -4,7 +4,7 @@ class mydb
     function openConn()
     {
         mysqli_report(MYSQLI_REPORT_OFF);
-        $conn = new mysqli("localhost", "root", "", "eride");
+        $conn = new mysqli("localhost", "root", "", "e_ride");
         if ($conn->connect_error) {
             die("Database connection failed: " . $conn->connect_error);
         }

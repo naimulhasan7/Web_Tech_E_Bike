@@ -9,7 +9,7 @@ function searchStations() {
     var keyword = keywordInput.value.trim();
     var xhr = new XMLHttpRequest();
 
-    xhr.open("GET", "../control/stationsearch_control.php?keyword=" + encodeURIComponent(keyword), true);
+    xhr.open("GET", "../controller/stationsearch_control.php?keyword=" + encodeURIComponent(keyword), true);
 
     xhr.onreadystatechange = function () {
         if (xhr.readyState !== 4) {
@@ -80,7 +80,7 @@ function showStations(stations) {
         editLink.textContent = "Edit";
 
         var deleteForm = document.createElement("form");
-        deleteForm.action = "../control/stationdelete_control.php";
+        deleteForm.action = "../controller/stationdelete_control.php";
         deleteForm.method = "post";
         deleteForm.addEventListener("submit", function (event) {
             if (!confirm("Delete this station?")) {
