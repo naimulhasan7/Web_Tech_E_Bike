@@ -1,0 +1,272 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, lightblue, aliceblue);
+    color: green;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+
+#header {
+    background: darkgreen;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    position: relative;
+    z-index: 2;
+}
+
+#header h1 {
+    margin: 0px;
+    font-size: 36px;
+    letter-spacing: 2px;
+}
+
+#header p {
+    margin: 5px 0 0;
+}
+
+/* 3. Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: darkslategray;
+    padding: 12px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar a:hover{
+    color: whitesmoke;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+
+.navbar a {
+    background: seagreen;
+}
+
+.navbar a.active {
+    background: seagreen;
+    font-weight: bold;
+}
+
+
+.container {
+    max-width: 650px;
+    width: 70%;
+    margin: 15px auto;
+    position: relative;
+}
+
+
+.form-card {
+    background: white;
+    padding: 10px;
+    border: 1px solid lightgray;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    overflow: hidden;
+}
+
+.form-card h2 {
+    color: darkgreen;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: slategray;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+
+fieldset {
+    border: 1px solid darkgray;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+legend {
+    color: darkgreen;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+select {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid darkgray;
+    border-radius: 6px;
+    font-size: 15px;
+    background: white;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: green;
+    box-shadow: 0 0 6px lightgreen;
+}
+
+
+.radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 18px;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.radio-group input {
+    accent-color: green;
+}
+
+
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.terms input {
+    accent-color: green;
+}
+
+.terms label {
+    margin: 0;
+    font-weight: normal;
+}
+
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+button {
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+
+button:hover {
+    background: darkgreen;
+    transform: translateY(-2px);
+}
+
+.clear-btn {
+    background: gray;
+}
+
+.clear-btn:hover {
+    background: dimgray;
+}
+
+
+.login-link {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 14px;
+}
+
+.login-link a {
+    color: green;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+
+footer {
+    background: darkslategray;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .form-card {
+        padding: 18px;
+    }
+
+    #header h1 {
+        font-size: 28px;
+    }
+
+    .navbar {
+        gap: 4px;
+    }
+
+    .navbar a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    fieldset {
+        padding: 12px;
+    }
+
+    button {
+        padding: 11px 22px;
+    }
+}

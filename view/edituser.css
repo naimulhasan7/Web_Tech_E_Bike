@@ -1,0 +1,47 @@
+
+body {
+    font-family: Arial;
+    background: #f3f6f8;
+}
+
+.box {
+    max-width: 550px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+h2 {
+    text-align: center;
+    color: #087f5b;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input, select {
+    width: 100%;
+    padding: 9px;
+    box-sizing: border-box;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 18px;
+    padding: 10px;
+    background: #087f5b;
+    color: white;
+    border: 0;
+    cursor: pointer;
+}
+
+.error {
+    color: red;
+}
+
+.success {
+    color: green;
+}
